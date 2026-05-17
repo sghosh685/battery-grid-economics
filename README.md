@@ -2,6 +2,8 @@
 
 > An interactive exploration of how battery storage and smart grids enable the clean energy transition.
 
+**🌐 Live Demo:** [battery-grid-economics.vercel.app](https://battery-grid-economics.vercel.app/)
+
 [![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.x-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
